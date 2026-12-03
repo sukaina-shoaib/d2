@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -24,7 +23,7 @@ pipeline {
                 sh '''
                     OUTPUT=$(docker run --rm ${IMAGE_NAME}:${BUILD_NUMBER})
                     echo "$OUTPUT"
-                    echo "$OUTPUT" | grep -q "Hello, World - for jenkins- for example-333"
+                    echo "$OUTPUT" | grep -q "Hello, World - for jenkins- for example-3335661454"
                 '''
             }
         }
